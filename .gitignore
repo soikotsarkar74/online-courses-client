@@ -1,3 +1,4 @@
 node_modules
 .env
 online-learning-firebase-admin-key.json
+vercel

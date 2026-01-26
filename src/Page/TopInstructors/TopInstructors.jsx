@@ -5,7 +5,8 @@ const TopInstructors = () => {
   const [instructors, setInstructors] = useState([]);
   const [loading, setLoading] = useState(true);
   useEffect(() => {
-    fetch('http://localhost:3000/top-instructors')
+    fetch('https://online-learning-server-sigma.vercel.app/top-instructors')
+    //http://localhost:3000/top-instructors
       .then(res => res.json())
       .then(data => {
         setInstructors(data);

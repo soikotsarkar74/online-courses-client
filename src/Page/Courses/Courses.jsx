@@ -24,7 +24,7 @@ const Courses = ({ course }) => {
       duration: duration || "N/A",
     };
 
-    fetch("http://localhost:3000/enroll-course", {
+    fetch("https://online-learning-server-seven.vercel.app/enroll-course", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(enrolledCourse),

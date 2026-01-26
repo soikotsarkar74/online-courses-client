@@ -17,7 +17,7 @@ const Login = () => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  // ✅ Email & Password Login
+
   const handleLogin = (e) => {
     e.preventDefault();
 

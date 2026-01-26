@@ -1,4 +1,4 @@
-import React, { useContext, useEffect, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";                                                                                                                                                                                                                                                                                                                                                                                                               
 import { Link } from "react-router-dom";
 import Swal from "sweetalert2";
 import AuthContext from "../../contexts/AuthContext";
@@ -7,7 +7,6 @@ import useAxiosSecure from "../hooks/useAxiosSecure";
 const AllCourses = () => {
   const { user } = useContext(AuthContext);
   const axiosSecure = useAxiosSecure();
-
   const [courses, setCourses] = useState([]);
   const [filteredCourses, setFilteredCourses] = useState([]);
   const [categories, setCategories] = useState([]);

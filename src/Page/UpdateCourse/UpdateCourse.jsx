@@ -10,7 +10,7 @@ const UpdateCourse = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/courses/${id}`)
+    fetch(`https://online-learning-server-sigma.vercel.app/courses/${id}`)
       .then(res => res.json())
       .then(data => {
         setCourse(data);
@@ -33,7 +33,7 @@ const UpdateCourse = () => {
     photo: e.target.photo.value,
   };
 
-  fetch(`http://localhost:3000/courses/${id}`, {
+  fetch(`https://online-learning-server-sigma.vercel.app/courses/${id}`, {
     method: "PUT",
    
     body: JSON.stringify(updatedCourse),

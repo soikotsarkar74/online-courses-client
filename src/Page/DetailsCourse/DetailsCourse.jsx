@@ -10,7 +10,7 @@ const DetailsCourse = () => {
   const [course, setCourse] = useState(null);
   const { user } = useContext(AuthContext);
   useEffect(() => {
-    axios.get(`http://localhost:3000/courses/${id}`)
+    axios.get(`https://online-learning-server-sigma.vercel.app/courses/${id}`)
     
       .then(data => setCourse(data.data))
       .catch(err => console.error(err));
@@ -35,7 +35,7 @@ const DetailsCourse = () => {
    
     };
 
-    fetch("http://localhost:3000/courses", {
+    fetch("https://online-learning-server-sigma.vercel.app/courses", {
       method: "POST",
       headers: {
         "content-type": "application/json",

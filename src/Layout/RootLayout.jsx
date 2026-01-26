@@ -8,7 +8,6 @@ const RootLayout = () => {
 			<Navbar></Navbar>
 			<Outlet></Outlet>
 			<Footer/>
-		
 		</div>
 	);
 };

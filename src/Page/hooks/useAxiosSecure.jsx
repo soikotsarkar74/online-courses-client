@@ -1,9 +1,9 @@
 import axios from "axios";
 import { getAuth, signOut } from "firebase/auth";
 import { useEffect } from "react";
-
 const axiosSecure = axios.create({
-  baseURL: "http://localhost:3000",
+  //baseURL: 'http://localhost:3000'
+  baseURL: 'https://online-learning-server-sigma.vercel.app'
 });
 
 const useAxiosSecure = () => {
@@ -15,7 +15,7 @@ const useAxiosSecure = () => {
       async (config) => {
         const user = auth.currentUser;
         if (user) {
-          const token = await user.getIdToken(true); 
+          const token = await user.getIdToken(true);
           config.headers.authorization = `Bearer ${token}`;
         }
         return config;
@@ -47,3 +47,25 @@ const useAxiosSecure = () => {
 };
 
 export default useAxiosSecure;
+
+// import axios from "axios";
+// import { getAuth } from "firebase/auth";
+// import app from "../../firebase/firebase.config";
+
+// const axiosSecure = axios.create({
+//   baseURL: "http://localhost:5000",
+// });
+
+// axiosSecure.interceptors.request.use(async (config) => {
+//   const auth = getAuth(app);
+//   const user = auth.currentUser;
+
+//   if (user) {
+//     const token = await user.getIdToken();
+//     config.headers.authorization = `Bearer ${token}`;
+//   }
+
+//   return config;
+// });
+
+// export default axiosSecure;

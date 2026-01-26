@@ -11,7 +11,7 @@ const CoursesDetails = () => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/populer-courses/${id}`,{
+    fetch(`https://online-learning-server-sigma.vercel.app/populer-courses/${id}`,{
       headers:{
         authorization: `Bearer ${user.accessToken}`
       }

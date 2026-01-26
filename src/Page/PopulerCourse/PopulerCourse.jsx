@@ -10,7 +10,7 @@ const PopulerCourse = () => {
   useEffect(() => {
     const fetchPopularCourses = async () => {
       try {
-        const res = await fetch("http://localhost:3000/populer-courses");
+        const res = await fetch("https://online-learning-server-sigma.vercel.app/populer-courses");
         if (!res.ok) {
           throw new Error("Failed to load popular courses");
         }

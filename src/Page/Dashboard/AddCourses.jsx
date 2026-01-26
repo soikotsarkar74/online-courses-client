@@ -69,7 +69,6 @@ const AddCourses = () => {
         return;
       }
 
-      // New course with unique courseToken
       const newCourse = {
         ...form,
         instructor: user.email,
